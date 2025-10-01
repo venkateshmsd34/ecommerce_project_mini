@@ -7,6 +7,7 @@ import jakarta.persistence.Id;
 
 @Entity
 public class User {
+	//id gernerated
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
